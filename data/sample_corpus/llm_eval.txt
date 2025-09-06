@@ -1,0 +1,1 @@
+Evaluating large language models involves both automated metrics and human judgments. ROUGE, BLEU, and BERTScore are commonly used for text quality, while human evaluation captures coherence, factuality, and usefulness. Agentic evaluation frameworks also test tool use and reasoning. For retrieval-augmented systems, IR metrics like Recall@k and nDCG@k assess retrieval quality.

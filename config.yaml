@@ -1,0 +1,21 @@
+# Global config
+chunk_tokens: 350
+chunk_overlap: 50
+embed_model: sentence-transformers/all-MiniLM-L6-v2
+bm25_k1: 1.5
+bm25_b: 0.75
+
+# Hybrid search
+rrf:
+  k: 60            # RRF constant
+  weight_bm25: 0.5
+  weight_embed: 0.5
+top_k: 5
+
+# Summarization
+summarizer_backend: openai   # "openai" or "transformers"
+openai_model: gpt-4o-mini
+transformers_model: facebook/bart-large-cnn
+max_input_tokens: 6000
+target_words: 150
+max_chunk_sents: 8
